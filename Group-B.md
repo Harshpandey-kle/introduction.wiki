@@ -1,4 +1,4 @@
-# Group B
+# Group 06
 ## Team member details:
 |SI.No| Name of the Student|Address|Hobbies|Photo|
 |-----|--------------------|-------|-------|-----|
